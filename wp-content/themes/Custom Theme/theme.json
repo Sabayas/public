@@ -1,0 +1,109 @@
+{
+   
+  "$schema": "https://schemas.wp.org/trunk/theme.json",
+  "version": 2,
+
+  "settings": {
+
+    "appearanceTools": true,
+
+    "layout": {
+      "contentSize": "1200px",
+      "wideSize": "1400px"
+    },
+
+    "spacing": {
+      "units": ["px","rem","%","vw"],
+      "blockGap": "24px"
+    },
+
+    "typography": {
+      "fluid": true,
+      "fontFamilies": [
+        {
+          "name": "Inter",
+          "slug": "inter",
+          "fontFamily": "Inter, sans-serif"
+        }
+      ],
+
+      "fontSizes":[
+        {
+          "name":"Small",
+          "slug":"small",
+          "size":"14px"
+        },
+        {
+          "name":"Medium",
+          "slug":"medium",
+          "size":"18px"
+        },
+        {
+          "name":"Large",
+          "slug":"large",
+          "size":"28px"
+        },
+        {
+          "name":"XL",
+          "slug":"xl",
+          "size":"42px"
+        }
+      ]
+    },
+
+    "color":{
+      "palette":[
+        {
+          "name":"Primary",
+          "slug":"primary",
+          "color":"#0A2540"
+        },
+
+        {
+          "name":"Secondary",
+          "slug":"secondary",
+          "color":"#635BFF"
+        },
+
+        {
+          "name":"Accent",
+          "slug":"accent",
+          "color":"#FF6B6B"
+        },
+
+        {
+          "name":"Light Gray",
+          "slug":"light-gray",
+          "color":"#F5F5F5"
+        }
+      ]
+    }
+
+  },
+
+  "styles":{
+
+    "typography":{
+      "fontFamily":"inter",
+      "lineHeight":"1.6"
+    },
+
+    "elements":{
+
+      "heading":{
+        "typography":{
+          "fontWeight":"600"
+        }
+      },
+
+      "link":{
+        "color":{
+          "text":"#0A2540"
+        }
+      }
+
+    }
+
+  }
+
+}
